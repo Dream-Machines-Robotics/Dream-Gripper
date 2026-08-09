@@ -27,6 +27,7 @@ uses less than EUR 1 of printed material.
 | [Dream Gripper TRLC.f3d](3D-Files/Dream%20Gripper%20TRLC.f3d) | Regular | Fusion 360 source model |
 | [Dream Gripper TRLC Jumbo.f3d](3D-Files/Dream%20Gripper%20TRLC%20Jumbo.f3d) | Jumbo | Fusion 360 source model |
 | [PLA-CF Backbone.stl](3D-Files/PLA-CF%20Backbone.stl) | Regular | Rigid printed backbone |
+| [PA-CF Backbone.stl](3D-Files/PA-CF%20Backbone.stl) | Regular | Rigid printed backbone, PA-CF variant |
 | [PLA-CF Backbone Jumbo.stl](3D-Files/PLA-CF%20Backbone%20Jumbo.stl) | Jumbo | Rigid printed backbone |
 | [TPU Insert.stl](3D-Files/TPU%20Insert.stl) | Regular | Soft printed insert |
 | [TPU Insert Jumbo.stl](3D-Files/TPU%20Insert%20Jumbo.stl) | Jumbo | Soft printed insert |
@@ -68,6 +69,11 @@ The design currently has two variations:
 | Rigid backbone | PLA-CF | [Bambu Lab PLA-CF](https://eu.store.bambulab.com/products/pla-cf) | EUR 26.99 |
 | Soft insert | TPU95A | [TPU95A filament](https://www.amazon.de/dp/B09KKZLZVR?ref=ppx_yo2ov_dt_b_fed_asin_title) | ~EUR 30.00 |
 | Contact surface | Grip tape | [Grip tape](https://www.amazon.de/dp/B0FB8LQ29P?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | EUR 16.99 |
+
+The regular backbone is also available as a PA-CF (carbon-fiber nylon) variant.
+PLA-CF is stiffer but quite brittle; PA-CF is tougher. Since PA-CF needs a bit
+more clearance on the arm mount, the PA-CF STL is exported with slightly larger
+tolerances. Print the STL that matches your material.
 
 ## Design Notes
 
