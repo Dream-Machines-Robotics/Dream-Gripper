@@ -7,22 +7,26 @@ the **Tentacle Gripper**, with fully soft fingers.
 
 ## Grippers
 
-| | Gripper | Materials | Files |
-|---|---|---|---|
-| <img src="readme_images/v2-render.jpg" alt="Render of a pair of Dream Gripper v2 fingers" width="240"> | **[Dream Gripper v2](#dream-gripper-v2-and-v2-large)**<br>Rigid backbone with a soft insert.<br>Finger length, including foot: 97 mm<br>Finger depth: 34.5 mm | Backbone: PAHT-CF<br>Insert: TPU 83A | [CAD (STEP)](3D-Files/v2/TRLC/Dream%20Gripper%20v2%20TRLC.step)<br>[Backbone&nbsp;(STL)](3D-Files/v2/TRLC/Backbone%20v2%20TRLC.stl)<br>[Insert (STL)](3D-Files/v2/TRLC/TPU%20Insert%20v2.stl) |
-| <img src="readme_images/v2-large-render.jpg" alt="Render of a pair of Dream Gripper v2 Large fingers" width="240"> | **[Dream Gripper v2 Large](#dream-gripper-v2-and-v2-large)**<br>The larger, more stable size of v2.<br>Finger length, including foot: 117 mm<br>Finger depth: 40.1 mm | Backbone: PAHT-CF<br>Insert: TPU 83A | [CAD (STEP)](3D-Files/v2%20Large/TRLC/Dream%20Gripper%20v2%20Large%20TRLC.step)<br>[Backbone&nbsp;(STL)](3D-Files/v2%20Large/TRLC/Backbone%20v2%20Large%20TRLC.stl)<br>[Insert (STL)](3D-Files/v2%20Large/TRLC/TPU%20Insert%20v2%20Large.stl) |
-| <img src="readme_images/main.jpeg" alt="Pair of printed Dream Gripper v1 fingers standing on a table" width="240"> | **[Dream Gripper v1](#older-versions)**<br>The earlier design, replaced by v2.<br>Finger length, including foot: 96 mm<br>Finger depth: 34.5 mm | Backbone: PLA-CF<br>Insert: TPU95A | [v1.2 CAD (Fusion 360)](3D-Files/v1.2/TRLC/Dream%20Gripper%20v1.2%20TRLC.f3d)<br>[v1.2 Backbone (STL)](3D-Files/v1.2/TRLC/Backbone%20v1.2%20TRLC%20PLA-CF.stl)<br>[v1.2 Insert (STL)](3D-Files/v1.2/TRLC/TPU%20Insert%20v1.2.stl)<br>[v1.1 files](#older-versions) |
-| <img src="readme_images/tentacle.jpeg" alt="Tentacle Gripper mounted on the DK1 arm, fingers open" width="240"> | **[Tentacle Gripper](#tentacle-gripper)**<br>Soft, fully flexible fingers. | Finger: TPU95A<br>Holder: PLA-CF or PLA | [Finger (STL)](3D-Files/Tentacle.stl)<br>[Holder (STL)](3D-Files/Tentacle%20Holder.stl) |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Gripper | Length | Depth | Materials | Files |
+|---|---|---|---|---|---|
+| <img src="readme_images/v2-render.jpg" alt="Render of a pair of Dream Gripper v2 fingers" width="140"> | **[Dream&nbsp;Gripper v2](#dream-gripper-v2-and-v2-large)**<br>Rigid backbone with a soft insert. | 97&nbsp;mm | 34.5&nbsp;mm | Backbone: PAHT‑CF<br>Insert: TPU&nbsp;83A | [CAD&nbsp;(STEP)](3D-Files/v2/TRLC/Dream%20Gripper%20v2%20TRLC.step)<br>[Backbone&nbsp;(STL)](3D-Files/v2/TRLC/Backbone%20v2%20TRLC.stl)<br>[Insert&nbsp;(STL)](3D-Files/v2/TRLC/TPU%20Insert%20v2.stl) |
+| <img src="readme_images/v2-large-render.jpg" alt="Render of a pair of Dream Gripper v2 Large fingers" width="140"> | **[Dream&nbsp;Gripper v2&nbsp;Large](#dream-gripper-v2-and-v2-large)**<br>The larger, more stable size of v2. | 117&nbsp;mm | 40.1&nbsp;mm | Backbone: PAHT‑CF<br>Insert: TPU&nbsp;83A | [CAD&nbsp;(STEP)](3D-Files/v2%20Large/TRLC/Dream%20Gripper%20v2%20Large%20TRLC.step)<br>[Backbone&nbsp;(STL)](3D-Files/v2%20Large/TRLC/Backbone%20v2%20Large%20TRLC.stl)<br>[Insert&nbsp;(STL)](3D-Files/v2%20Large/TRLC/TPU%20Insert%20v2%20Large.stl) |
+| <img src="readme_images/v1-render.jpg" alt="Render of a pair of Dream Gripper v1 fingers" width="140"> | **[Dream&nbsp;Gripper v1](#older-versions)**<br>The original design, replaced by v2. | 96&nbsp;mm | 35.1&nbsp;mm | Backbone: PLA‑CF or PA‑CF<br>Insert: TPU95A | [CAD&nbsp;(Fusion&nbsp;360)](3D-Files/v1/TRLC/Dream%20Gripper%20v1%20TRLC.f3d)<br>[Backbone PLA‑CF&nbsp;(STL)](3D-Files/v1/TRLC/Backbone%20v1%20TRLC%20PLA-CF.stl)<br>[Backbone PA‑CF&nbsp;(STL)](3D-Files/v1/TRLC/Backbone%20v1%20TRLC%20PA-CF.stl)<br>[Insert&nbsp;(STL)](3D-Files/v1/TRLC/TPU%20Insert%20v1.stl) |
+| <img src="readme_images/v1-wide-render.jpg" alt="Render of a pair of Dream Gripper v1 Wide fingers" width="140"> | **[Dream&nbsp;Gripper v1&nbsp;Wide](#older-versions)**<br>v1 with a larger insert and less backbone bending. | 96&nbsp;mm | 34.5&nbsp;mm | Backbone: PLA‑CF<br>Insert: TPU95A | [CAD&nbsp;(Fusion&nbsp;360)](3D-Files/v1%20Wide/TRLC/Dream%20Gripper%20v1%20Wide%20TRLC.f3d)<br>[Backbone&nbsp;(STL)](3D-Files/v1%20Wide/TRLC/Backbone%20v1%20Wide%20TRLC%20PLA-CF.stl)<br>[Insert&nbsp;(STL)](3D-Files/v1%20Wide/TRLC/TPU%20Insert%20v1%20Wide.stl) |
+| <img src="readme_images/tentacle.jpeg" alt="Tentacle Gripper mounted on the DK1 arm, fingers open" width="140"> | **[Tentacle&nbsp;Gripper](#tentacle-gripper)**<br>Soft, fully flexible fingers. | 98&nbsp;mm | 37.9&nbsp;mm | Finger: TPU95A<br>Holder: PLA‑CF or PLA | [Finger&nbsp;(STL)](3D-Files/Tentacle.stl)<br>[Holder&nbsp;(STL)](3D-Files/Tentacle%20Holder.stl) |
+
+Length is the finger including the foot. Depth does not include the soft insert of
+the Dream Gripper.
 
 ## Materials
 
 | Material | Used for | Example | Price |
 |---|---|---|---|
-| PAHT-CF | Backbone of v2 and v2 Large | [Bambu Lab PAHT-CF](https://eu.store.bambulab.com/products/paht-cf) | EUR 53.99 |
-| TPU 83A | Insert of v2 and v2 Large | [eSUN TPE-83A](https://eu.esun3d.com/elastic-tpe-83a-product) (also sold as TPU-83A) | EUR 36.99 |
-| TPU95A | Tentacle finger, insert of v1.1 and v1.2 | [TPU95A filament](https://www.amazon.de/dp/B09KKZLZVR?ref=ppx_yo2ov_dt_b_fed_asin_title) | ~EUR 30.00 |
-| PLA-CF | Tentacle holder, backbone of v1.1 and v1.2 | [Bambu Lab PLA-CF](https://eu.store.bambulab.com/products/pla-cf) | EUR 26.99 |
-| Grip tape | Contact surface of all Dream Grippers | [Grip tape](https://www.amazon.de/dp/B0FB8LQ29P?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | EUR 16.99 |
+| PAHT‑CF | Backbone of v2 and v2 Large | [Bambu Lab PAHT‑CF](https://eu.store.bambulab.com/products/paht-cf) | EUR&nbsp;53.99 |
+| TPU 83A | Insert of v2 and v2 Large | [eSUN TPE‑83A](https://eu.esun3d.com/elastic-tpe-83a-product) (also sold as TPU‑83A) | EUR&nbsp;36.99 |
+| TPU95A | Tentacle finger, insert of v1 and v1&nbsp;Wide | [TPU95A filament](https://www.amazon.de/dp/B09KKZLZVR?ref=ppx_yo2ov_dt_b_fed_asin_title) | ~EUR&nbsp;30.00 |
+| PLA‑CF | Tentacle holder, backbone of v1 and v1&nbsp;Wide | [Bambu Lab PLA‑CF](https://eu.store.bambulab.com/products/pla-cf) | EUR&nbsp;26.99 |
+| Grip&nbsp;tape | Contact surface of all Dream Grippers | [Grip tape](https://www.amazon.de/dp/B0FB8LQ29P?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | EUR&nbsp;16.99 |
 
 ## Dream Gripper v2 and v2 Large
 
@@ -36,7 +40,7 @@ larger objects such as mugs, using only standard 3D-printing materials and grip
 tape.
 
 Both sizes pair a curved, open backbone with a honeycomb TPU insert that is wider
-than in v1. The insert slides into a slot in the back of the backbone. This gives
+than in v1 and v1 Wide. The insert slides into a slot in the back of the backbone. This gives
 a rigid connection, and the insert is still easy to swap. Both use the same
 mounting foot for the TRLC-DK1.
 
@@ -56,7 +60,7 @@ mounting foot for the TRLC-DK1.
 </table>
 
 A new version number is a new iteration that replaces the previous one. A name
-such as "Large" is a different size of the same version. These two sizes were
+such as "Large" or "Wide" is a variant of the same version. These two sizes were
 first published as v2.3 (now v2) and v2.4 (now v2 Large).
 
 ### Print and assemble v2
@@ -132,29 +136,31 @@ TPU wraps the grip tape layer around the edges of the object.
 
 ## Older versions
 
-Dream Gripper v2 replaces these versions. The files stay available.
+Dream Gripper v2 replaces these versions. The files stay available. v1 and v1 Wide
+were first published as v1.1 (now v1) and v1.2 (now v1 Wide).
 
 <details>
-<summary><b>Dream Gripper v1.1 and v1.2: files, assembly and photos</b></summary>
+<summary><b>Dream Gripper v1 and v1 Wide: files, assembly and photos</b></summary>
 
 <br>
 
-- **v1.1** - the original gripper design.
-- **v1.2** - a modified v1.1 with reduced backbone bending and more inside grip.
-  This helps with wide, flat objects such as PCBs and tasks that need a stronger
-  grip on a small surface, such as pulling open a zip bag.
+- **v1** - the original gripper design.
+- **v1 Wide** - a modified v1 with a larger insert, reduced backbone bending and
+  more inside grip. This helps with wide, flat objects such as PCBs and tasks
+  that need a stronger grip on a small surface, such as pulling open a zip bag.
+  The fingers are as long as in v1.
 
 | Version | CAD model | Backbone (STL) | Insert (STL) |
 |---|---|---|---|
-| **v1.1** | [Fusion 360](3D-Files/v1.1/TRLC/Dream%20Gripper%20v1.1%20TRLC.f3d) | [PLA-CF](3D-Files/v1.1/TRLC/Backbone%20v1.1%20TRLC%20PLA-CF.stl) or [PA-CF](3D-Files/v1.1/TRLC/Backbone%20v1.1%20TRLC%20PA-CF.stl) | [TPU95A](3D-Files/v1.1/TRLC/TPU%20Insert%20v1.1.stl) |
-| **v1.2** | [Fusion 360](3D-Files/v1.2/TRLC/Dream%20Gripper%20v1.2%20TRLC.f3d) | [PLA-CF](3D-Files/v1.2/TRLC/Backbone%20v1.2%20TRLC%20PLA-CF.stl) | [TPU95A](3D-Files/v1.2/TRLC/TPU%20Insert%20v1.2.stl) |
+| **v1** | [Fusion 360](3D-Files/v1/TRLC/Dream%20Gripper%20v1%20TRLC.f3d) | [PLA-CF](3D-Files/v1/TRLC/Backbone%20v1%20TRLC%20PLA-CF.stl) or [PA-CF](3D-Files/v1/TRLC/Backbone%20v1%20TRLC%20PA-CF.stl) | [TPU95A](3D-Files/v1/TRLC/TPU%20Insert%20v1.stl) |
+| **v1 Wide** | [Fusion 360](3D-Files/v1%20Wide/TRLC/Dream%20Gripper%20v1%20Wide%20TRLC.f3d) | [PLA-CF](3D-Files/v1%20Wide/TRLC/Backbone%20v1%20Wide%20TRLC%20PLA-CF.stl) | [TPU95A](3D-Files/v1%20Wide/TRLC/TPU%20Insert%20v1%20Wide.stl) |
 
-The v1.1 backbone is also available as a PA-CF (carbon-fiber nylon) variant.
+The v1 backbone is also available as a PA-CF (carbon-fiber nylon) variant.
 PLA-CF is stiffer but quite brittle; PA-CF is tougher. Since PA-CF needs a bit
 more clearance on the arm mount, the PA-CF STL is exported with slightly larger
 tolerances. Print the STL that matches your material.
 
-**Print and assemble v1.1 and v1.2**
+**Print and assemble v1 and v1 Wide**
 
 1. Print the backbone in **PLA-CF** and the insert in **TPU95A**.
 2. Remove all supports from both parts.
@@ -165,16 +171,19 @@ tolerances. Print the STL that matches your material.
    the TPU by a few centimeters on each side. This helps prevent loosening over
    time.
 
-A single v1 gripper in PLA-CF and TPU95A uses less than EUR 5 of printed
-material.
+A single v1 or v1 Wide gripper in PLA-CF and TPU95A uses less than EUR 5 of
+printed material.
 
-**Photos of the v1 design**
+**Photos**
 
 <table>
   <tr>
     <td colspan="2">
-      <img src="readme_images/main.jpeg" alt="Pair of v1 fingers standing on a table">
+      <img src="readme_images/main.jpeg" alt="Printed v1 finger (left) and v1 Wide finger (right) standing on a table">
     </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">v1 (left) and v1 Wide (right)</td>
   </tr>
   <tr>
     <td width="50%">
@@ -192,6 +201,9 @@ material.
       <img src="readme_images/o-ring.jpeg" alt="v1 fingers picking up an O-ring">
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center">v1, mounted on the arm</td>
+  </tr>
 </table>
 
 </details>
@@ -201,8 +213,8 @@ material.
 Built by **[Sixtus Klein](https://www.linkedin.com/in/sixtus-klein-a41421265/?skipRedirect=true)**
 & **[Janne Stiefel](https://jannestiefel.com/)** at **[Dream Machines](https://dream-machines.eu/)**.
 
-- v1.1 by **Sixtus Klein**.
-- v1.2, v2 and v2 Large by **[Janne Stiefel](https://jannestiefel.com/)**.
+- v1 by **Sixtus Klein**.
+- v1 Wide, v2 and v2 Large by **[Janne Stiefel](https://jannestiefel.com/)**.
 
 The Tentacle Gripper is adapted from the soft finger design in
 **[TRLC-DK1](https://github.com/robot-learning-co/trlc-dk1)** by The Robot
