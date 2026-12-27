@@ -1,15 +1,9 @@
 # Dream Gripper
 
-<p align="center">
-  <img src="readme_images/v2-large-photo-arm-side.jpg" alt="Printed Dream Gripper v2 Large fingers mounted on the DK1 arm" width="320">
-</p>
-
 This repository contains 3D-printable, open-source grippers for the TRLC-DK1 arm
-from [The Robot Learning Company](https://www.robot-learning.co/). The main
-design is the **Dream Gripper**: it picks up small objects such as O-rings
-while still holding larger objects such as mugs, using only standard
-3D-printing materials and grip tape. The repo also includes the **Tentacle
-Gripper**, a soft TPU gripper adapted from TRLC's soft finger design.
+from [The Robot Learning Company](https://www.robot-learning.co/). There are
+two designs: the **Dream Gripper**, with a rigid backbone and a soft insert, and
+the **Tentacle Gripper**, with fully soft fingers.
 
 ## Grippers
 
@@ -30,6 +24,10 @@ photos for v1, and the v1.1 files, are under [Older versions](#older-versions).
   <img src="readme_images/v2-sizes-render.jpg" alt="Render of a v2 finger (left) and a v2 Large finger (right) at the same scale" width="860">
 </p>
 <p align="center">v2 (left) and v2 Large (right) at the same scale (render)</p>
+
+The Dream Gripper picks up small objects such as O-rings while still holding
+larger objects such as mugs, using only standard 3D-printing materials and grip
+tape.
 
 Both sizes pair a curved, open backbone with a honeycomb TPU insert that is wider
 than in v1. The insert slides into a slot in the back of the backbone. This gives
