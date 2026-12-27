@@ -15,9 +15,9 @@ Gripper**, a soft TPU gripper adapted from TRLC's soft finger design.
 
 | | Gripper | Materials | Files |
 |---|---|---|---|
-| <img src="readme_images/v2-render.jpg" alt="Render of a pair of Dream Gripper v2 fingers" width="240"> | **[Dream Gripper v2](#dream-gripper-v2-and-v2-large)**<br>Rigid backbone with a soft insert.<br>Finger length: 97 mm | Backbone: PAHT-CF<br>Insert: TPU 83A | [CAD (STEP)](3D-Files/v2/TRLC/Dream%20Gripper%20v2%20TRLC.step)<br>[Backbone&nbsp;(STL)](3D-Files/v2/TRLC/Backbone%20v2%20TRLC.stl)<br>[Insert (STL)](3D-Files/v2/TRLC/TPU%20Insert%20v2.stl) |
-| <img src="readme_images/v2-large-render.jpg" alt="Render of a pair of Dream Gripper v2 Large fingers" width="240"> | **[Dream Gripper v2 Large](#dream-gripper-v2-and-v2-large)**<br>The larger, more stable size of v2.<br>Finger length: 117 mm | Backbone: PAHT-CF<br>Insert: TPU 83A | [CAD (STEP)](3D-Files/v2%20Large/TRLC/Dream%20Gripper%20v2%20Large%20TRLC.step)<br>[Backbone&nbsp;(STL)](3D-Files/v2%20Large/TRLC/Backbone%20v2%20Large%20TRLC.stl)<br>[Insert (STL)](3D-Files/v2%20Large/TRLC/TPU%20Insert%20v2%20Large.stl) |
-| <img src="readme_images/main.jpeg" alt="Pair of printed Dream Gripper v1 fingers standing on a table" width="240"> | **[Dream Gripper v1](#older-versions)**<br>The earlier design, replaced by v2.<br>Finger length: 96 mm | Backbone: PLA-CF<br>Insert: TPU95A | [v1.2 CAD (Fusion 360)](3D-Files/v1.2/TRLC/Dream%20Gripper%20v1.2%20TRLC.f3d)<br>[v1.2 Backbone (STL)](3D-Files/v1.2/TRLC/Backbone%20v1.2%20TRLC%20PLA-CF.stl)<br>[v1.2 Insert (STL)](3D-Files/v1.2/TRLC/TPU%20Insert%20v1.2.stl)<br>[v1.1 files](#older-versions) |
+| <img src="readme_images/v2-render.jpg" alt="Render of a pair of Dream Gripper v2 fingers" width="240"> | **[Dream Gripper v2](#dream-gripper-v2-and-v2-large)**<br>Rigid backbone with a soft insert.<br>Finger length, including foot: 97 mm<br>Finger depth: 34.5 mm | Backbone: PAHT-CF<br>Insert: TPU 83A | [CAD (STEP)](3D-Files/v2/TRLC/Dream%20Gripper%20v2%20TRLC.step)<br>[Backbone&nbsp;(STL)](3D-Files/v2/TRLC/Backbone%20v2%20TRLC.stl)<br>[Insert (STL)](3D-Files/v2/TRLC/TPU%20Insert%20v2.stl) |
+| <img src="readme_images/v2-large-render.jpg" alt="Render of a pair of Dream Gripper v2 Large fingers" width="240"> | **[Dream Gripper v2 Large](#dream-gripper-v2-and-v2-large)**<br>The larger, more stable size of v2.<br>Finger length, including foot: 117 mm<br>Finger depth: 40.1 mm | Backbone: PAHT-CF<br>Insert: TPU 83A | [CAD (STEP)](3D-Files/v2%20Large/TRLC/Dream%20Gripper%20v2%20Large%20TRLC.step)<br>[Backbone&nbsp;(STL)](3D-Files/v2%20Large/TRLC/Backbone%20v2%20Large%20TRLC.stl)<br>[Insert (STL)](3D-Files/v2%20Large/TRLC/TPU%20Insert%20v2%20Large.stl) |
+| <img src="readme_images/main.jpeg" alt="Pair of printed Dream Gripper v1 fingers standing on a table" width="240"> | **[Dream Gripper v1](#older-versions)**<br>The earlier design, replaced by v2.<br>Finger length, including foot: 96 mm<br>Finger depth: 34.5 mm | Backbone: PLA-CF<br>Insert: TPU95A | [v1.2 CAD (Fusion 360)](3D-Files/v1.2/TRLC/Dream%20Gripper%20v1.2%20TRLC.f3d)<br>[v1.2 Backbone (STL)](3D-Files/v1.2/TRLC/Backbone%20v1.2%20TRLC%20PLA-CF.stl)<br>[v1.2 Insert (STL)](3D-Files/v1.2/TRLC/TPU%20Insert%20v1.2.stl)<br>[v1.1 files](#older-versions) |
 | <img src="readme_images/tentacle.jpeg" alt="Tentacle Gripper mounted on the DK1 arm, fingers open" width="240"> | **[Tentacle Gripper](#tentacle-gripper)**<br>Soft, fully flexible fingers. | Finger: TPU95A<br>Holder: PLA-CF or PLA | [Finger (STL)](3D-Files/Tentacle.stl)<br>[Holder (STL)](3D-Files/Tentacle%20Holder.stl) |
 
 A new version number is a new iteration that replaces the previous one. A name
@@ -36,23 +36,18 @@ than in v1. The insert slides into a slot in the back of the backbone. This give
 a rigid connection, and the insert is still easy to swap. Both use the same
 mounting foot for the TRLC-DK1.
 
-| | v2 | v2 Large |
-|---|---|---|
-| Finger length, including foot | 97 mm | 117 mm |
-| Finger depth | 34.5 mm | 40.1 mm |
-
 <table>
   <tr>
     <td width="50%">
-      <img src="readme_images/v2-photo-finger.jpg" alt="Printed v2 finger with a white TPU insert, without grip tape">
+      <img src="readme_images/v2-photo-finger.jpg" alt="Printed v2 finger with a white TPU insert">
     </td>
     <td width="50%">
       <img src="readme_images/v2-large-photo-arm-side.jpg" alt="Printed v2 Large fingers with grip tape on the DK1 gripper">
     </td>
   </tr>
   <tr>
-    <td align="center">v2, printed, before adding grip tape</td>
-    <td align="center">v2 Large, printed and mounted on the arm</td>
+    <td align="center">v2, printed</td>
+    <td align="center">v2 Large, mounted on the arm</td>
   </tr>
 </table>
 
