@@ -14,9 +14,15 @@ the **Tentacle Gripper**, with fully soft fingers.
 | <img src="readme_images/main.jpeg" alt="Pair of printed Dream Gripper v1 fingers standing on a table" width="240"> | **[Dream Gripper v1](#older-versions)**<br>The earlier design, replaced by v2.<br>Finger length, including foot: 96 mm<br>Finger depth: 34.5 mm | Backbone: PLA-CF<br>Insert: TPU95A | [v1.2 CAD (Fusion 360)](3D-Files/v1.2/TRLC/Dream%20Gripper%20v1.2%20TRLC.f3d)<br>[v1.2 Backbone (STL)](3D-Files/v1.2/TRLC/Backbone%20v1.2%20TRLC%20PLA-CF.stl)<br>[v1.2 Insert (STL)](3D-Files/v1.2/TRLC/TPU%20Insert%20v1.2.stl)<br>[v1.1 files](#older-versions) |
 | <img src="readme_images/tentacle.jpeg" alt="Tentacle Gripper mounted on the DK1 arm, fingers open" width="240"> | **[Tentacle Gripper](#tentacle-gripper)**<br>Soft, fully flexible fingers. | Finger: TPU95A<br>Holder: PLA-CF or PLA | [Finger (STL)](3D-Files/Tentacle.stl)<br>[Holder (STL)](3D-Files/Tentacle%20Holder.stl) |
 
-A new version number is a new iteration that replaces the previous one. A name
-such as "Large" is a different size of the same version. Assembly steps and
-photos for v1, and the v1.1 files, are under [Older versions](#older-versions).
+## Materials
+
+| Material | Used for | Example | Price |
+|---|---|---|---|
+| PAHT-CF | Backbone of v2 and v2 Large | [Bambu Lab PAHT-CF](https://eu.store.bambulab.com/products/paht-cf) | EUR 53.99 |
+| TPU 83A | Insert of v2 and v2 Large | [eSUN TPE-83A](https://eu.esun3d.com/elastic-tpe-83a-product) (also sold as TPU-83A) | EUR 36.99 |
+| TPU95A | Tentacle finger, insert of v1.1 and v1.2 | [TPU95A filament](https://www.amazon.de/dp/B09KKZLZVR?ref=ppx_yo2ov_dt_b_fed_asin_title) | ~EUR 30.00 |
+| PLA-CF | Tentacle holder, backbone of v1.1 and v1.2 | [Bambu Lab PLA-CF](https://eu.store.bambulab.com/products/pla-cf) | EUR 26.99 |
+| Grip tape | Contact surface of all Dream Grippers | [Grip tape](https://www.amazon.de/dp/B0FB8LQ29P?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | EUR 16.99 |
 
 ## Dream Gripper v2 and v2 Large
 
@@ -49,7 +55,9 @@ mounting foot for the TRLC-DK1.
   </tr>
 </table>
 
-These two sizes were first published as v2.3 (now v2) and v2.4 (now v2 Large).
+A new version number is a new iteration that replaces the previous one. A name
+such as "Large" is a different size of the same version. These two sizes were
+first published as v2.3 (now v2) and v2.4 (now v2 Large).
 
 ### Print and assemble v2
 
@@ -103,16 +111,6 @@ from the TRLC-DK1 repo:
 Print the [finger](3D-Files/Tentacle.stl) in **TPU95A** and the
 [holder](3D-Files/Tentacle%20Holder.stl) in a stiffer material such as
 **PLA-CF** or plain **PLA**.
-
-## Materials
-
-| Material | Used for | Example | Price |
-|---|---|---|---|
-| PAHT-CF | Backbone of v2 and v2 Large | [Bambu Lab PAHT-CF](https://eu.store.bambulab.com/products/paht-cf) | EUR 53.99 |
-| TPU 83A | Insert of v2 and v2 Large | [eSUN TPE-83A](https://eu.esun3d.com/elastic-tpe-83a-product) (also sold as TPU-83A) | EUR 36.99 |
-| TPU95A | Tentacle finger, insert of v1.1 and v1.2 | [TPU95A filament](https://www.amazon.de/dp/B09KKZLZVR?ref=ppx_yo2ov_dt_b_fed_asin_title) | ~EUR 30.00 |
-| PLA-CF | Tentacle holder, backbone of v1.1 and v1.2 | [Bambu Lab PLA-CF](https://eu.store.bambulab.com/products/pla-cf) | EUR 26.99 |
-| Grip tape | Contact surface of all Dream Grippers | [Grip tape](https://www.amazon.de/dp/B0FB8LQ29P?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1) | EUR 16.99 |
 
 ## Design notes
 
