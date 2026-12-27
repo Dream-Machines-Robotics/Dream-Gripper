@@ -17,11 +17,12 @@ Gripper**, a soft TPU gripper adapted from TRLC's soft finger design.
 |---|---|---|---|
 | <img src="readme_images/v2-render.jpg" alt="Render of a pair of Dream Gripper v2 fingers" width="240"> | **[Dream Gripper v2](#dream-gripper-v2-and-v2-large)**<br>Rigid backbone with a soft insert.<br>Finger length: 97 mm | Backbone: PAHT-CF<br>Insert: TPU 83A | [CAD (STEP)](3D-Files/v2/TRLC/Dream%20Gripper%20v2%20TRLC.step)<br>[Backbone&nbsp;(STL)](3D-Files/v2/TRLC/Backbone%20v2%20TRLC.stl)<br>[Insert (STL)](3D-Files/v2/TRLC/TPU%20Insert%20v2.stl) |
 | <img src="readme_images/v2-large-render.jpg" alt="Render of a pair of Dream Gripper v2 Large fingers" width="240"> | **[Dream Gripper v2 Large](#dream-gripper-v2-and-v2-large)**<br>The larger, more stable size of v2.<br>Finger length: 117 mm | Backbone: PAHT-CF<br>Insert: TPU 83A | [CAD (STEP)](3D-Files/v2%20Large/TRLC/Dream%20Gripper%20v2%20Large%20TRLC.step)<br>[Backbone&nbsp;(STL)](3D-Files/v2%20Large/TRLC/Backbone%20v2%20Large%20TRLC.stl)<br>[Insert (STL)](3D-Files/v2%20Large/TRLC/TPU%20Insert%20v2%20Large.stl) |
-| <img src="readme_images/tentacle-grasp-full.jpeg" alt="Tentacle Gripper on the DK1 arm, fully closed" width="240"> | **[Tentacle Gripper](#tentacle-gripper)**<br>Soft, fully flexible fingers. | Finger: TPU95A<br>Holder: PLA-CF or PLA | [Finger (STL)](3D-Files/Tentacle.stl)<br>[Holder (STL)](3D-Files/Tentacle%20Holder.stl) |
+| <img src="readme_images/main.jpeg" alt="Pair of printed Dream Gripper v1 fingers standing on a table" width="240"> | **[Dream Gripper v1](#older-versions)**<br>The earlier design, replaced by v2.<br>Finger length: 96 mm | Backbone: PLA-CF<br>Insert: TPU95A | [v1.2 CAD (Fusion 360)](3D-Files/v1.2/TRLC/Dream%20Gripper%20v1.2%20TRLC.f3d)<br>[v1.2 Backbone (STL)](3D-Files/v1.2/TRLC/Backbone%20v1.2%20TRLC%20PLA-CF.stl)<br>[v1.2 Insert (STL)](3D-Files/v1.2/TRLC/TPU%20Insert%20v1.2.stl)<br>[v1.1 files](#older-versions) |
+| <img src="readme_images/tentacle.jpeg" alt="Tentacle Gripper mounted on the DK1 arm, fingers open" width="240"> | **[Tentacle Gripper](#tentacle-gripper)**<br>Soft, fully flexible fingers. | Finger: TPU95A<br>Holder: PLA-CF or PLA | [Finger (STL)](3D-Files/Tentacle.stl)<br>[Holder (STL)](3D-Files/Tentacle%20Holder.stl) |
 
 A new version number is a new iteration that replaces the previous one. A name
-such as "Large" is a different size of the same version. Dream Gripper v1.1 and
-v1.2 are under [Older versions](#older-versions).
+such as "Large" is a different size of the same version. Assembly steps and
+photos for v1, and the v1.1 files, are under [Older versions](#older-versions).
 
 ## Dream Gripper v2 and v2 Large
 
