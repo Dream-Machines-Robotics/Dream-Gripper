@@ -153,8 +153,11 @@ were first published as v1.1 (now v1) and v1.2 (now v1 Wide).
 | Version | CAD model | Backbone (STL) | Insert (STL) |
 |---|---|---|---|
 | **v1** | [Fusion 360](3D-Files/v1/TRLC/Dream%20Gripper%20v1%20TRLC.f3d) | [PLA-CF](3D-Files/v1/TRLC/Backbone%20v1%20TRLC%20PLA-CF.stl) or [PA-CF](3D-Files/v1/TRLC/Backbone%20v1%20TRLC%20PA-CF.stl) | [TPU95A](3D-Files/v1/TRLC/TPU%20Insert%20v1.stl) |
-| **v1 YAM** | [STEP](3D-Files/v1/YAM) · [build123d](cad/v1/YAM) | [Left](3D-Files/v1/YAM/Backbone%20v1%20YAM%20Left.stl) and [Right](3D-Files/v1/YAM/Backbone%20v1%20YAM%20Right.stl) | [TPU95A](3D-Files/v1/TRLC/TPU%20Insert%20v1.stl) |
+| **v1 YAM** | [STEP](3D-Files/v1/YAM/Backbone%20v1%20YAM.step) | [Backbone](3D-Files/v1/YAM/Backbone%20v1%20YAM.stl) | [TPU95A](3D-Files/v1/TRLC/TPU%20Insert%20v1.stl) |
 | **v1 Wide** | [Fusion 360](3D-Files/v1%20Wide/TRLC/Dream%20Gripper%20v1%20Wide%20TRLC.f3d) | [PLA-CF](3D-Files/v1%20Wide/TRLC/Backbone%20v1%20Wide%20TRLC%20PLA-CF.stl) | [TPU95A](3D-Files/v1%20Wide/TRLC/TPU%20Insert%20v1%20Wide.stl) |
+
+The v1 YAM backbone is the same part on the left and right, so print it twice and
+turn one by 180°. Its printed fit and strength are untested.
 
 The v1 TRLC backbone is also available as a PA-CF (carbon-fiber nylon) variant.
 PLA-CF is stiffer but quite brittle; PA-CF is tougher. Since PA-CF needs a bit
